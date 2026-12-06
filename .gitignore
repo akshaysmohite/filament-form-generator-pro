@@ -1,0 +1,13 @@
+/vendor/
+.phpunit.cache
+.phpunit.result.cache
+composer.lock
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.key
+*.pem
+credentials.json

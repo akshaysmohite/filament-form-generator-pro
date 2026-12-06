@@ -1,0 +1,40 @@
+{
+    "name": "akshaysmohite/filament-form-generator-pro",
+    "type": "library",
+    "description": "Premium visual form schema builder for Filament v5. Arranges most form and layout components, then exports PHP.",
+    "keywords": [
+        "laravel",
+        "filament",
+        "filament-plugin",
+        "filament5",
+        "form-builder",
+        "filament-form-generator"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Akshay",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "filament/filament": "^5.0",
+        "illuminate/contracts": "^11.28|^12.0|^13.0",
+        "spatie/laravel-package-tools": "^1.16"
+    },
+    "autoload": {
+        "psr-4": {
+            "Akshay\\FilamentFormGeneratorPro\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Akshay\\FilamentFormGeneratorPro\\FilamentFormGeneratorProServiceProvider"
+            ]
+        }
+    },
+    "prefer-stable": true,
+    "minimum-stability": "stable"
+}
