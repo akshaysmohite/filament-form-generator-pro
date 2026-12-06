@@ -4,6 +4,20 @@ Free visual builder for **Filament 5**. Arrange the form and layout components F
 
 It generates code you paste into your app. It does not render a finished public form, store submissions, or give visitors a form URL. The Filament 3 package `akshaysmohite/filament-form-generator` is a separate plugin with a different page slug.
 
+## Screenshots
+
+The workspace is the component list, the form preview, and the field settings for the selected component.
+
+![Form Generator Pro builder](https://raw.githubusercontent.com/akshaysmohite/filament-form-generator-pro/main/docs/images/builder.jpg)
+
+The same form exported as Filament 5 PHP.
+
+![Generated PHP schema](https://raw.githubusercontent.com/akshaysmohite/filament-form-generator-pro/main/docs/images/generated-code.jpg)
+
+Dark mode uses the same layout.
+
+![Form Generator Pro in dark mode](https://raw.githubusercontent.com/akshaysmohite/filament-form-generator-pro/main/docs/images/builder-dark.jpg)
+
 ## Requirements
 
 | Package | Version |
