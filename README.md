@@ -1,8 +1,8 @@
 # Filament Form Generator Pro
 
-Premium visual builder for **Filament 5**. Arrange most of the form and layout components Filament ships, then copy a PHP schema into a Resource, Page, or schema class.
+Free visual builder for **Filament 5**. Arrange the form and layout components Filament ships, then copy a PHP schema into a Resource, Page, or schema class.
 
-This package is separate from the free Filament 3 builder. It generates code you paste into your app. It does not store submissions or publish a public form URL.
+It generates code you paste into your app. It does not render a finished public form, store submissions, or give visitors a form URL. The Filament 3 package `akshaysmohite/filament-form-generator` is a separate plugin with a different page slug.
 
 ## Requirements
 
@@ -129,4 +129,4 @@ php tests/CodeGeneratorTest.php
 
 ## License
 
-MIT. See [LICENSE.md](LICENSE.md).
+MIT. See [LICENSE.md](LICENSE.md). The plugin is free to use. Donations are optional and are not a support contract.

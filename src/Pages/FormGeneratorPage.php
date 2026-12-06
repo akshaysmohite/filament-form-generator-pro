@@ -5,19 +5,19 @@ namespace Akshay\FilamentFormGeneratorPro\Pages;
 use Akshay\FilamentFormGeneratorPro\FilamentFormGeneratorProPlugin;
 use Akshay\FilamentFormGeneratorPro\Services\CodeGenerator;
 use Filament\Pages\Page;
-use Filament\Support\Enums\MaxWidth;
+use Filament\Support\Enums\Width;
 use Illuminate\Contracts\Support\Htmlable;
 use Livewire\Attributes\Renderless;
 
 class FormGeneratorPage extends Page
 {
-    protected static string $view = 'filament-form-generator-pro::pages.form-generator';
+    protected string $view = 'filament-form-generator-pro::pages.form-generator';
 
     protected static ?string $slug = 'filament-form-generator-pro';
 
-    public function getMaxContentWidth(): MaxWidth | string | null
+    public function getMaxContentWidth(): Width | string | null
     {
-        return MaxWidth::Full;
+        return Width::Full;
     }
 
     public static function canAccess(): bool
@@ -29,7 +29,7 @@ class FormGeneratorPage extends Page
         }
     }
 
-    public static function getNavigationGroup(): ?string
+    public static function getNavigationGroup(): string | \UnitEnum | null
     {
         try {
             return FilamentFormGeneratorProPlugin::get()->getNavigationGroup();
@@ -47,7 +47,7 @@ class FormGeneratorPage extends Page
         }
     }
 
-    public static function getNavigationLabel(): string
+    public static function getNavigationLabel(): string | Htmlable
     {
         try {
             return FilamentFormGeneratorProPlugin::get()->getNavigationLabel();
@@ -65,7 +65,7 @@ class FormGeneratorPage extends Page
         }
     }
 
-    public function getTitle(): string
+    public function getTitle(): string | Htmlable
     {
         return static::getNavigationLabel();
     }

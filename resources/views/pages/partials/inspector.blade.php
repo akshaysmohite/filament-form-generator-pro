@@ -1,10 +1,13 @@
-<div class="fg-inspector max-h-[48rem] overflow-y-auto border-t border-gray-200 bg-gray-50 p-4 dark:border-gray-800 dark:bg-gray-950">
-    <div class="mb-3 flex items-center justify-between border-b border-gray-200 pb-2 dark:border-gray-800">
-        <h3 class="text-sm font-semibold">Settings</h3>
-        <span x-show="selectedNode" class="rounded bg-amber-50 px-2 py-0.5 text-[11px] font-semibold text-amber-700" x-text="selectedNode?.type"></span>
+<div class="fg-inspector">
+    <div class="fg-inspector-head">
+        <h3>Field settings</h3>
+        <span x-show="selectedNode" class="fg-type-badge" x-text="selectedNode?.type"></span>
     </div>
 
-    <div x-show="!selectedNode" class="py-10 text-center text-xs text-gray-400">Select a component to edit it.</div>
+    <div x-show="!selectedNode" class="fg-inspector-empty">
+        <x-filament::icon icon="heroicon-o-adjustments-vertical" class="h-8 w-8" />
+        <p>Select a component from the canvas to edit its properties.</p>
+    </div>
 
     <div x-show="selectedNode" class="flex flex-col gap-3">
         <template x-if="selectedNode && ['Section', 'Tabs', 'Callout', 'Tab', 'Step'].includes(selectedNode.type)">

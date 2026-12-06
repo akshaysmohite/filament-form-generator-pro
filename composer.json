@@ -1,7 +1,7 @@
 {
     "name": "akshaysmohite/filament-form-generator-pro",
     "type": "library",
-    "description": "Premium visual form schema builder for Filament v5. Arranges most form and layout components, then exports PHP.",
+    "description": "Visual form schema builder for Filament v5. Arrange form and layout components, then copy the PHP into a Resource or schema class.",
     "keywords": [
         "laravel",
         "filament",

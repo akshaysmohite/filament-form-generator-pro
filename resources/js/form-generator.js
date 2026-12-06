@@ -402,7 +402,7 @@ function generateCodeLocal(nodes, wrapInMethod = false, useFqcn = false) {
 }
 
 function icon(path) {
-    return `<svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="${path}"/></svg>`;
+    return `<svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="${path}"/></svg>`;
 }
 
 export default function formGenerator() {
@@ -725,7 +725,7 @@ export default function formGenerator() {
             if (type === 'CheckboxList') node.columns = 1;
             if (DATE_TYPES.includes(type)) {
                 node.native = false;
-                node.displayFormat = type === 'TimePicker' ? 'H:i' : 'd/m/Y';
+                node.displayFormat = type === 'TimePicker' ? 'H:i' : (type === 'DateTimePicker' ? 'd/m/Y H:i' : 'd/m/Y');
             }
             if (type === 'FileUpload') {
                 node.image = false;
