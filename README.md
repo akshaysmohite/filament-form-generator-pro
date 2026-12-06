@@ -143,4 +143,4 @@ php tests/CodeGeneratorTest.php
 
 ## License
 
-MIT. See [LICENSE.md](LICENSE.md). The plugin is free to use. Donations are optional and are not a support contract.
+MIT. See [LICENSE.md](LICENSE.md). The plugin is free to use. Sponsorships are optional and are not a support contract. You can sponsor the work on [GitHub Sponsors](https://github.com/sponsors/akshaysmohite).
